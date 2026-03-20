@@ -1,0 +1,7 @@
+C:\Users\mamma\source\repos\BattleGameConsoleVersion1\BattleGameConsoleVersion1\obj\Debug\BattleGameConsoleVersion1.csproj.AssemblyReference.cache
+C:\Users\mamma\source\repos\BattleGameConsoleVersion1\BattleGameConsoleVersion1\obj\Debug\BattleGameConsoleVersion1.csproj.CoreCompileInputs.cache
+C:\Users\mamma\source\repos\BattleGameConsoleVersion1\BattleGameConsoleVersion1\bin\Debug\BattleGameConsoleVersion1.exe.config
+C:\Users\mamma\source\repos\BattleGameConsoleVersion1\BattleGameConsoleVersion1\bin\Debug\BattleGameConsoleVersion1.exe
+C:\Users\mamma\source\repos\BattleGameConsoleVersion1\BattleGameConsoleVersion1\bin\Debug\BattleGameConsoleVersion1.pdb
+C:\Users\mamma\source\repos\BattleGameConsoleVersion1\BattleGameConsoleVersion1\obj\Debug\BattleGameConsoleVersion1.exe
+C:\Users\mamma\source\repos\BattleGameConsoleVersion1\BattleGameConsoleVersion1\obj\Debug\BattleGameConsoleVersion1.pdb
